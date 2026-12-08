@@ -10,6 +10,7 @@ hledger [bs|balancesheet] not:tag:clopen
 hledger [cf|cashflow]
 
 # Show expenses per tag
+hledger [bs|balancesheet] --pivot=<TAG_NAME>
 hledger [is|incomestatement] --pivot=<TAG_NAME>
 ```
 
